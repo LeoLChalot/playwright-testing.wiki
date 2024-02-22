@@ -1,4 +1,4 @@
-![Logo PlayWright](https://github.com/LeoLChalot/playwright-testing/blob/main/playwright-logo.svg)
+<div style="text-align:center"><img src="https://github.com/LeoLChalot/playwright-testing/blob/main/playwright-logo.svg" /></div>
 Welcome to the playwright-testing wiki!
 # Prise en main de Playwright
 
