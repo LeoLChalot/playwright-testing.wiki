@@ -1,7 +1,7 @@
 <p align="center" width="100%">
     <img width="33%" src="https://github.com/LeoLChalot/playwright-testing/blob/main/playwright-logo.svg">
 </p>
-Welcome to the playwright-testing wiki!
+<p align="center" width="100%">Welcome to the playwright-testing wiki!</p>
 
 # Prise en main de Playwright
 
