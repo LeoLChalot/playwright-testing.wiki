@@ -1,5 +1,8 @@
-<div style="text-align:center"><img src="https://github.com/LeoLChalot/playwright-testing/blob/main/playwright-logo.svg" /></div>
+<p align="center" width="100%">
+    <img width="33%" src="https://github.com/LeoLChalot/playwright-testing/blob/main/playwright-logo.svg">
+</p>
 Welcome to the playwright-testing wiki!
+
 # Prise en main de Playwright
 
 ## Installation
