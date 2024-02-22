@@ -1,3 +1,4 @@
+![Logo PlayWright](https://github.com/LeoLChalot/playwright-testing/playwright-logo.png)
 Welcome to the playwright-testing wiki!
 # Prise en main de Playwright
 
